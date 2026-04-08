@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>乔奕飞 · 拼凑成爱你哦</title>
+  <style>
+    :root {
+      --bg1: #1a0a14;
+      --bg2: #2d1528;
+      --accent: #ff6b9d;
+      --text: #fce4ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans SC", sans-serif;
+      background: linear-gradient(160deg, var(--bg1), var(--bg2) 50%, #1a1520);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1.5rem 1rem 2rem;
+    }
+    h1 {
+      font-weight: 600;
+      font-size: clamp(1rem, 4vw, 1.35rem);
+      letter-spacing: 0.12em;
+      margin: 0 0 0.35rem;
+      color: var(--accent);
+    }
+    .sub {
+      font-size: 0.85rem;
+      opacity: 0.75;
+      margin-bottom: 1.25rem;
+    }
+    .panel {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 107, 157, 0.25);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+      max-width: 960px;
+      width: 100%;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.25rem;
+      align-items: center;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+    }
+    .controls label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      cursor: pointer;
+    }
+    input[type="range"] {
+      width: 120px;
+      accent-color: var(--accent);
+    }
+    button {
+      font-family: inherit;
+      padding: 0.45rem 1rem;
+      border-radius: 8px;
+      border: 1px solid var(--accent);
+      background: rgba(255, 107, 157, 0.15);
+      color: var(--text);
+      cursor: pointer;
+    }
+    button:hover {
+      background: rgba(255, 107, 157, 0.3);
+    }
+    .canvas-wrap {
+      width: 100%;
+      overflow: auto;
+      border-radius: 8px;
+      background: rgba(0, 0, 0, 0.25);
+    }
+    canvas {
+      display: block;
+      margin: 0 auto;
+      max-width: 100%;
+      height: auto;
+    }
+    .hint {
+      margin-top: 0.85rem;
+      font-size: 0.8rem;
+      opacity: 0.6;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <h1>用「乔奕飞」拼出「爱你哦」</h1>
+  <p class="sub">每个小块都是完整的三个字，整体组成目标字样</p>
+  <div class="panel">
+    <div class="controls">
+      <label>
+        疏密
+        <input type="range" id="density" min="8" max="28" value="16" />
+      </label>
+      <label>
+        笔画灵敏度
+        <input type="range" id="threshold" min="6" max="45" value="16" />
+      </label>
+      <button type="button" id="redraw">重新生成</button>
+    </div>
+    <div class="canvas-wrap">
+      <canvas id="out" width="900" height="320"></canvas>
+    </div>
+    <p class="hint">原理：先在离屏画布上写出「爱你哦」作为形状参考，再在笔画区域内用「乔奕飞」铺满。可调疏密与阈值微调效果。手机浏览器也可直接打开本页。</p>
+  </div>
+
+  <script>
+    (function () {
+      const TILE = "乔奕飞";
+      const TARGET = "爱你哦";
+
+      const canvas = document.getElementById("out");
+      const ctx = canvas.getContext("2d", { alpha: false });
+      const densityEl = document.getElementById("density");
+      const thresholdEl = document.getElementById("threshold");
+
+      const CSS_W = 900;
+      const CSS_H = 320;
+
+      function setupCanvas() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(CSS_W * dpr);
+        canvas.height = Math.floor(CSS_H * dpr);
+        canvas.style.width = CSS_W + "px";
+        canvas.style.height = CSS_H + "px";
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      }
+
+      function draw() {
+        setupCanvas();
+        const W = CSS_W;
+        const H = CSS_H;
+        const step = Number(densityEl.value);
+        const thresh = Number(thresholdEl.value) / 100;
+
+        const off = document.createElement("canvas");
+        off.width = W;
+        off.height = H;
+        const octx = off.getContext("2d", { willReadFrequently: true });
+
+        octx.fillStyle = "#ffffff";
+        octx.fillRect(0, 0, W, H);
+        octx.fillStyle = "#000000";
+        const fontSize = Math.min(W / TARGET.length * 0.55, H * 0.72);
+        octx.font = "bold " + fontSize + 'px "Microsoft YaHei", "PingFang SC", sans-serif';
+        octx.textAlign = "center";
+        octx.textBaseline = "middle";
+        octx.fillText(TARGET, W / 2, H / 2);
+
+        const { data } = octx.getImageData(0, 0, W, H);
+
+        ctx.fillStyle = "#120810";
+        ctx.fillRect(0, 0, W, H);
+
+        const grad = ctx.createLinearGradient(0, 0, W, H);
+        grad.addColorStop(0, "#ffb3c9");
+        grad.addColorStop(0.5, "#ff6b9d");
+        grad.addColorStop(1, "#c94b7c");
+        ctx.fillStyle = grad;
+        ctx.textAlign = "center";
+        ctx.textBaseline = "middle";
+
+        const tileFont = Math.max(10, step * 0.55);
+        ctx.font = tileFont + 'px "Microsoft YaHei", "PingFang SC", sans-serif';
+
+        for (let y = 0; y < H; y += step) {
+          for (let x = 0; x < W; x += step) {
+            let dark = 0;
+            let n = 0;
+            for (let dy = 0; dy < step && y + dy < H; dy++) {
+              for (let dx = 0; dx < step && x + dx < W; dx++) {
+                const i = ((y + dy) * W + (x + dx)) * 4;
+                const lum = (data[i] + data[i + 1] + data[i + 2]) / 3;
+                dark += (255 - lum) / 255;
+                n++;
+              }
+            }
+            if (n && dark / n > thresh) {
+              ctx.fillText(TILE, x + step / 2, y + step / 2);
+            }
+          }
+        }
+      }
+
+      densityEl.addEventListener("input", draw);
+      thresholdEl.addEventListener("input", draw);
+      document.getElementById("redraw").addEventListener("click", draw);
+      window.addEventListener("resize", draw);
+      draw();
+    })();
+  </script>
+</body>
+</html>
