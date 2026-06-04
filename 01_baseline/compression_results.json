@@ -1,0 +1,18 @@
+{
+  "original_text": "I have a dog",
+  "original_bytes": 12,
+  "original_bits": 96,
+  "num_tokens": 3,
+  "compressed_bits_theoretical": 20,
+  "compressed_bits_actual": 64,
+  "compressed_bytes_actual": 8,
+  "compression_ratio_theoretical": 4.8,
+  "compression_ratio_actual": 1.5,
+  "bits_per_token_theoretical": 6.666666666666667,
+  "bits_per_token_actual": 21.333333333333332,
+  "cross_entropy_bits": 19.113308456132913,
+  "entropy_bits": 28.373641967773438,
+  "efficiency": 0.9556654228066457,
+  "savings_vs_utf8": 32,
+  "savings_percentage": 33.333333333333336
+}

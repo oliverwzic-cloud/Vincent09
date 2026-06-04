@@ -1,0 +1,62 @@
+[
+  {
+    "bucket_label": "8-10",
+    "n_sentences": 100,
+    "total_original_bytes": 4009,
+    "total_lm_compressed_bytes": 800,
+    "total_gzip9_bytes": 5842,
+    "total_bz2_level9_bytes": 7178,
+    "R_lm": 0.19955101022698926,
+    "R_gzip": 1.4572212521825891,
+    "R_bz2": 1.7904714392616612,
+    "note": "Per-sentence gzip/bz2: each sentence compressed independently (same protocol as LM sums)."
+  },
+  {
+    "bucket_label": "9-12",
+    "n_sentences": 100,
+    "total_original_bytes": 4626,
+    "total_lm_compressed_bytes": 800,
+    "total_gzip9_bytes": 6363,
+    "total_bz2_level9_bytes": 7638,
+    "R_lm": 0.17293558149589278,
+    "R_gzip": 1.3754863813229572,
+    "R_bz2": 1.6511024643320362,
+    "note": "Per-sentence gzip/bz2: each sentence compressed independently (same protocol as LM sums)."
+  },
+  {
+    "bucket_label": "13-14",
+    "n_sentences": 100,
+    "total_original_bytes": 6048,
+    "total_lm_compressed_bytes": 800,
+    "total_gzip9_bytes": 7478,
+    "total_bz2_level9_bytes": 8639,
+    "R_lm": 0.13227513227513227,
+    "R_gzip": 1.2364417989417988,
+    "R_bz2": 1.4284060846560847,
+    "note": "Per-sentence gzip/bz2: each sentence compressed independently (same protocol as LM sums)."
+  },
+  {
+    "bucket_label": "15-16",
+    "n_sentences": 100,
+    "total_original_bytes": 6931,
+    "total_lm_compressed_bytes": 1352,
+    "total_gzip9_bytes": 7996,
+    "total_bz2_level9_bytes": 9146,
+    "R_lm": 0.1950656470927716,
+    "R_gzip": 1.1536574808829894,
+    "R_bz2": 1.3195787043716636,
+    "note": "Per-sentence gzip/bz2: each sentence compressed independently (same protocol as LM sums)."
+  },
+  {
+    "bucket_label": "16-18",
+    "n_sentences": 100,
+    "total_original_bytes": 7671,
+    "total_lm_compressed_bytes": 2000,
+    "total_gzip9_bytes": 8456,
+    "total_bz2_level9_bytes": 9598,
+    "R_lm": 0.2607222004953722,
+    "R_gzip": 1.1023334636944335,
+    "R_bz2": 1.2512058401772912,
+    "note": "Per-sentence gzip/bz2: each sentence compressed independently (same protocol as LM sums)."
+  }
+]

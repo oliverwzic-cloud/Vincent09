@@ -1,0 +1,1062 @@
+{
+  "timestamp": "20251026_175252",
+  "model_path": "models\\fine_tuned\\gpt2-snli",
+  "test_data_file": "data\\processed\\snli_test_8_10_tokens_15_sentences.jsonl",
+  "total_sentences": 15,
+  "total_original_size_bytes": 572,
+  "total_compressed_size_bytes": 180,
+  "overall_compression_ratio": 0.3146853146853147,
+  "space_saved_percent": 68.53146853146853,
+  "individual_results": [
+    {
+      "original_text": "The church has cracks in the ceiling.",
+      "original_size_bytes": 37,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.32432432432432434,
+      "tokens": [
+        464,
+        4928,
+        468,
+        23217,
+        287,
+        262,
+        13387,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 464,
+          "token": "The",
+          "probability": 0.1
+        },
+        {
+          "token_id": 4928,
+          "token": " church",
+          "probability": 0.0001473635493312031
+        },
+        {
+          "token_id": 468,
+          "token": " has",
+          "probability": 0.08637434244155884
+        },
+        {
+          "token_id": 23217,
+          "token": " cracks",
+          "probability": 3.3905819236679235e-06
+        },
+        {
+          "token_id": 287,
+          "token": " in",
+          "probability": 0.7957342863082886
+        },
+        {
+          "token_id": 262,
+          "token": " the",
+          "probability": 0.39329779148101807
+        },
+        {
+          "token_id": 13387,
+          "token": " ceiling",
+          "probability": 0.44161567091941833
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.8958948850631714
+        }
+      ],
+      "compressed_data": "f9b2f2492bbedd3f08000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 1.3602219514386127,
+      "theoretical_bytes": 0.17002774392982659,
+      "total_entropy": 0.5754039529780253,
+      "theoretical_ratio": 0.021253467991228323
+    },
+    {
+      "original_text": "A choir singing at a baseball game.",
+      "original_size_bytes": 35,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.34285714285714286,
+      "tokens": [
+        32,
+        42644,
+        13777,
+        379,
+        257,
+        9283,
+        983,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 42644,
+          "token": " choir",
+          "probability": 0.0007002337952144444
+        },
+        {
+          "token_id": 13777,
+          "token": " singing",
+          "probability": 0.03400802239775658
+        },
+        {
+          "token_id": 379,
+          "token": " at",
+          "probability": 0.051057592034339905
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.6807397603988647
+        },
+        {
+          "token_id": 9283,
+          "token": " baseball",
+          "probability": 0.0011950895423069596
+        },
+        {
+          "token_id": 983,
+          "token": " game",
+          "probability": 0.9313663244247437
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9521195888519287
+        }
+      ],
+      "compressed_data": "3aac0b89aa08e03f08000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.016825131664609163,
+      "theoretical_bytes": 0.0021031414580761454,
+      "total_entropy": 0.016726210349850286,
+      "theoretical_ratio": 0.00026289268225951817
+    },
+    {
+      "original_text": "A man poses in front of an ad.",
+      "original_size_bytes": 30,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.4,
+      "tokens": [
+        32,
+        582,
+        17313,
+        287,
+        2166,
+        286,
+        281,
+        512,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390032559633255
+        },
+        {
+          "token_id": 17313,
+          "token": " poses",
+          "probability": 0.0015040856087580323
+        },
+        {
+          "token_id": 287,
+          "token": " in",
+          "probability": 0.12545731663703918
+        },
+        {
+          "token_id": 2166,
+          "token": " front",
+          "probability": 0.8134480118751526
+        },
+        {
+          "token_id": 286,
+          "token": " of",
+          "probability": 0.9988641738891602
+        },
+        {
+          "token_id": 281,
+          "token": " an",
+          "probability": 0.06043190509080887
+        },
+        {
+          "token_id": 512,
+          "token": " ad",
+          "probability": 0.013872996903955936
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.7974334955215454
+        }
+      ],
+      "compressed_data": "2890f17fe8f2df3f09000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.0056408371501045105,
+      "theoretical_bytes": 0.0007051046437630638,
+      "total_entropy": 0.005624604951497171,
+      "theoretical_ratio": 7.83449604181182e-05
+    },
+    {
+      "original_text": "Tons of people are gathered around the statue.",
+      "original_size_bytes": 46,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2608695652173913,
+      "tokens": [
+        51,
+        684,
+        286,
+        661,
+        389,
+        9272,
+        1088,
+        262,
+        15207,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 51,
+          "token": "T",
+          "probability": 1.7909378544564504e-05
+        },
+        {
+          "token_id": 684,
+          "token": "ons",
+          "probability": 2.6176714982284466e-06
+        },
+        {
+          "token_id": 286,
+          "token": " of",
+          "probability": 0.9705401062965393
+        },
+        {
+          "token_id": 661,
+          "token": " people",
+          "probability": 0.44131192564964294
+        },
+        {
+          "token_id": 389,
+          "token": " are",
+          "probability": 0.5527341961860657
+        },
+        {
+          "token_id": 9272,
+          "token": " gathered",
+          "probability": 0.028277304023504257
+        },
+        {
+          "token_id": 1088,
+          "token": " around",
+          "probability": 0.18460896611213684
+        },
+        {
+          "token_id": 262,
+          "token": " the",
+          "probability": 0.11003050208091736
+        },
+        {
+          "token_id": 15207,
+          "token": " statue",
+          "probability": 0.00940759852528572
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9965907335281372
+        }
+      ],
+      "compressed_data": "ddb42b001108c23f0a000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 1.903916830653041,
+      "theoretical_bytes": 0.23798960383163012,
+      "total_entropy": 0.8092620073783444,
+      "theoretical_ratio": 0.023798960383163013
+    },
+    {
+      "original_text": "A land rover is being driven across a river.",
+      "original_size_bytes": 44,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2727272727272727,
+      "tokens": [
+        32,
+        1956,
+        35761,
+        318,
+        852,
+        7986,
+        1973,
+        257,
+        7850,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 1956,
+          "token": " land",
+          "probability": 9.334559763374273e-06
+        },
+        {
+          "token_id": 35761,
+          "token": " rover",
+          "probability": 0.00011698402522597462
+        },
+        {
+          "token_id": 318,
+          "token": " is",
+          "probability": 0.5480810403823853
+        },
+        {
+          "token_id": 852,
+          "token": " being",
+          "probability": 0.030180320143699646
+        },
+        {
+          "token_id": 7986,
+          "token": " driven",
+          "probability": 0.1212899312376976
+        },
+        {
+          "token_id": 1973,
+          "token": " across",
+          "probability": 0.011078858748078346
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.32677263021469116
+        },
+        {
+          "token_id": 7850,
+          "token": " river",
+          "probability": 0.04261847212910652
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9947496056556702
+        }
+      ],
+      "compressed_data": "f8516bd91805d63f0a000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.6833409419409217,
+      "theoretical_bytes": 0.0854176177426152,
+      "total_entropy": 0.4633644767933228,
+      "theoretical_ratio": 0.008541761774261521
+    },
+    {
+      "original_text": "A land rover is being driven across a river.",
+      "original_size_bytes": 44,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2727272727272727,
+      "tokens": [
+        32,
+        1956,
+        35761,
+        318,
+        852,
+        7986,
+        1973,
+        257,
+        7850,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 1956,
+          "token": " land",
+          "probability": 9.334559763374273e-06
+        },
+        {
+          "token_id": 35761,
+          "token": " rover",
+          "probability": 0.00011698402522597462
+        },
+        {
+          "token_id": 318,
+          "token": " is",
+          "probability": 0.5480810403823853
+        },
+        {
+          "token_id": 852,
+          "token": " being",
+          "probability": 0.030180320143699646
+        },
+        {
+          "token_id": 7986,
+          "token": " driven",
+          "probability": 0.1212899312376976
+        },
+        {
+          "token_id": 1973,
+          "token": " across",
+          "probability": 0.011078858748078346
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.32677263021469116
+        },
+        {
+          "token_id": 7850,
+          "token": " river",
+          "probability": 0.04261847212910652
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9947496056556702
+        }
+      ],
+      "compressed_data": "f8516bd91805d63f0a000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.6833409419409217,
+      "theoretical_bytes": 0.0854176177426152,
+      "total_entropy": 0.4633644767933228,
+      "theoretical_ratio": 0.008541761774261521
+    },
+    {
+      "original_text": "A land rover is being driven across a river.",
+      "original_size_bytes": 44,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2727272727272727,
+      "tokens": [
+        32,
+        1956,
+        35761,
+        318,
+        852,
+        7986,
+        1973,
+        257,
+        7850,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 1956,
+          "token": " land",
+          "probability": 9.334559763374273e-06
+        },
+        {
+          "token_id": 35761,
+          "token": " rover",
+          "probability": 0.00011698402522597462
+        },
+        {
+          "token_id": 318,
+          "token": " is",
+          "probability": 0.5480810403823853
+        },
+        {
+          "token_id": 852,
+          "token": " being",
+          "probability": 0.030180320143699646
+        },
+        {
+          "token_id": 7986,
+          "token": " driven",
+          "probability": 0.1212899312376976
+        },
+        {
+          "token_id": 1973,
+          "token": " across",
+          "probability": 0.011078858748078346
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.32677263021469116
+        },
+        {
+          "token_id": 7850,
+          "token": " river",
+          "probability": 0.04261847212910652
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9947496056556702
+        }
+      ],
+      "compressed_data": "f8516bd91805d63f0a000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.6833409419409217,
+      "theoretical_bytes": 0.0854176177426152,
+      "total_entropy": 0.4633644767933228,
+      "theoretical_ratio": 0.008541761774261521
+    },
+    {
+      "original_text": "A man playing an electric guitar on stage.",
+      "original_size_bytes": 42,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2857142857142857,
+      "tokens": [
+        32,
+        582,
+        2712,
+        281,
+        5186,
+        10047,
+        319,
+        3800,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390032559633255
+        },
+        {
+          "token_id": 2712,
+          "token": " playing",
+          "probability": 0.00646323524415493
+        },
+        {
+          "token_id": 281,
+          "token": " an",
+          "probability": 0.04869530722498894
+        },
+        {
+          "token_id": 5186,
+          "token": " electric",
+          "probability": 0.05818302184343338
+        },
+        {
+          "token_id": 10047,
+          "token": " guitar",
+          "probability": 0.96543949842453
+        },
+        {
+          "token_id": 319,
+          "token": " on",
+          "probability": 0.33844152092933655
+        },
+        {
+          "token_id": 3800,
+          "token": " stage",
+          "probability": 0.764362633228302
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9862682819366455
+        }
+      ],
+      "compressed_data": "601b0c2f1df8df3f09000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.0015434581440192784,
+      "theoretical_bytes": 0.0001929322680024098,
+      "total_entropy": 0.00154255602664334,
+      "theoretical_ratio": 2.1436918666934424e-05
+    },
+    {
+      "original_text": "A man playing banjo on the floor.",
+      "original_size_bytes": 33,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.36363636363636365,
+      "tokens": [
+        32,
+        582,
+        2712,
+        3958,
+        7639,
+        319,
+        262,
+        4314,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390032559633255
+        },
+        {
+          "token_id": 2712,
+          "token": " playing",
+          "probability": 0.00646323524415493
+        },
+        {
+          "token_id": 3958,
+          "token": " ban",
+          "probability": 0.0006497690919786692
+        },
+        {
+          "token_id": 7639,
+          "token": "jo",
+          "probability": 0.6574476957321167
+        },
+        {
+          "token_id": 319,
+          "token": " on",
+          "probability": 0.34197500348091125
+        },
+        {
+          "token_id": 262,
+          "token": " the",
+          "probability": 0.31744810938835144
+        },
+        {
+          "token_id": 4314,
+          "token": " floor",
+          "probability": 0.013126177713274956
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9654932618141174
+        }
+      ],
+      "compressed_data": "b5d4f077e9c1df3f09000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.012954536921234668,
+      "theoretical_bytes": 0.0016193171151543334,
+      "total_entropy": 0.012868136850878956,
+      "theoretical_ratio": 0.00017992412390603705
+    },
+    {
+      "original_text": "A man playing an electric guitar on stage.",
+      "original_size_bytes": 42,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2857142857142857,
+      "tokens": [
+        32,
+        582,
+        2712,
+        281,
+        5186,
+        10047,
+        319,
+        3800,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390032559633255
+        },
+        {
+          "token_id": 2712,
+          "token": " playing",
+          "probability": 0.00646323524415493
+        },
+        {
+          "token_id": 281,
+          "token": " an",
+          "probability": 0.04869530722498894
+        },
+        {
+          "token_id": 5186,
+          "token": " electric",
+          "probability": 0.05818302184343338
+        },
+        {
+          "token_id": 10047,
+          "token": " guitar",
+          "probability": 0.96543949842453
+        },
+        {
+          "token_id": 319,
+          "token": " on",
+          "probability": 0.33844152092933655
+        },
+        {
+          "token_id": 3800,
+          "token": " stage",
+          "probability": 0.764362633228302
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9862682819366455
+        }
+      ],
+      "compressed_data": "601b0c2f1df8df3f09000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.0015434581440192784,
+      "theoretical_bytes": 0.0001929322680024098,
+      "total_entropy": 0.00154255602664334,
+      "theoretical_ratio": 2.1436918666934424e-05
+    },
+    {
+      "original_text": "A man playing an electric guitar on stage.",
+      "original_size_bytes": 42,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2857142857142857,
+      "tokens": [
+        32,
+        582,
+        2712,
+        281,
+        5186,
+        10047,
+        319,
+        3800,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390032559633255
+        },
+        {
+          "token_id": 2712,
+          "token": " playing",
+          "probability": 0.00646323524415493
+        },
+        {
+          "token_id": 281,
+          "token": " an",
+          "probability": 0.04869530722498894
+        },
+        {
+          "token_id": 5186,
+          "token": " electric",
+          "probability": 0.05818302184343338
+        },
+        {
+          "token_id": 10047,
+          "token": " guitar",
+          "probability": 0.96543949842453
+        },
+        {
+          "token_id": 319,
+          "token": " on",
+          "probability": 0.33844152092933655
+        },
+        {
+          "token_id": 3800,
+          "token": " stage",
+          "probability": 0.764362633228302
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9862682819366455
+        }
+      ],
+      "compressed_data": "601b0c2f1df8df3f09000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.0015434581440192784,
+      "theoretical_bytes": 0.0001929322680024098,
+      "total_entropy": 0.00154255602664334,
+      "theoretical_ratio": 2.1436918666934424e-05
+    },
+    {
+      "original_text": "A man is eating pb and j",
+      "original_size_bytes": 24,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.5,
+      "tokens": [
+        32,
+        582,
+        318,
+        6600,
+        279,
+        65,
+        290,
+        474
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 582,
+          "token": " man",
+          "probability": 0.2390030175447464
+        },
+        {
+          "token_id": 318,
+          "token": " is",
+          "probability": 0.4641050100326538
+        },
+        {
+          "token_id": 6600,
+          "token": " eating",
+          "probability": 0.01168906781822443
+        },
+        {
+          "token_id": 279,
+          "token": " p",
+          "probability": 0.0007180187967605889
+        },
+        {
+          "token_id": 65,
+          "token": "b",
+          "probability": 0.0003040707961190492
+        },
+        {
+          "token_id": 290,
+          "token": " and",
+          "probability": 0.0006631707074120641
+        },
+        {
+          "token_id": 474,
+          "token": " j",
+          "probability": 0.00298387766815722
+        }
+      ],
+      "compressed_data": "a7b4bb150af8de3f08000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.047770336844657375,
+      "theoretical_bytes": 0.005971292105582172,
+      "total_entropy": 0.04722960559735922,
+      "theoretical_ratio": 0.0007464115131977715
+    },
+    {
+      "original_text": "A tan girl runs leans over an object",
+      "original_size_bytes": 36,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.3333333333333333,
+      "tokens": [
+        32,
+        25706,
+        2576,
+        4539,
+        39416,
+        625,
+        281,
+        2134
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 25706,
+          "token": " tan",
+          "probability": 0.0007030334672890604
+        },
+        {
+          "token_id": 2576,
+          "token": " girl",
+          "probability": 0.000961767858825624
+        },
+        {
+          "token_id": 4539,
+          "token": " runs",
+          "probability": 0.010762570425868034
+        },
+        {
+          "token_id": 39416,
+          "token": " leans",
+          "probability": 1e-06
+        },
+        {
+          "token_id": 625,
+          "token": " over",
+          "probability": 0.17413699626922607
+        },
+        {
+          "token_id": 281,
+          "token": " an",
+          "probability": 0.003496661549434066
+        },
+        {
+          "token_id": 2134,
+          "token": " object",
+          "probability": 0.13644468784332275
+        }
+      ],
+      "compressed_data": "8dd55612a568e73f08000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 2.611813072096126,
+      "theoretical_bytes": 0.32647663401201577,
+      "total_entropy": 0.4506089303997139,
+      "theoretical_ratio": 0.04080957925150197
+    },
+    {
+      "original_text": "A family is out at a restaurant.",
+      "original_size_bytes": 32,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.375,
+      "tokens": [
+        32,
+        1641,
+        318,
+        503,
+        379,
+        257,
+        7072,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 1641,
+          "token": " family",
+          "probability": 0.00698626646772027
+        },
+        {
+          "token_id": 318,
+          "token": " is",
+          "probability": 0.4993336796760559
+        },
+        {
+          "token_id": 503,
+          "token": " out",
+          "probability": 0.004221504088491201
+        },
+        {
+          "token_id": 379,
+          "token": " at",
+          "probability": 0.065631203353405
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.1971345692873001
+        },
+        {
+          "token_id": 7072,
+          "token": " restaurant",
+          "probability": 0.04553643614053726
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.8466659784317017
+        }
+      ],
+      "compressed_data": "2ab84e19f2eedf3f08000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.003155953566245559,
+      "theoretical_bytes": 0.0003944941957806949,
+      "total_entropy": 0.0031531360233271193,
+      "theoretical_ratio": 4.931177447258686e-05
+    },
+    {
+      "original_text": "A couple walk hand in hand down a street.",
+      "original_size_bytes": 41,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.2926829268292683,
+      "tokens": [
+        32,
+        3155,
+        2513,
+        1021,
+        287,
+        1021,
+        866,
+        257,
+        4675,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 32,
+          "token": "A",
+          "probability": 0.1
+        },
+        {
+          "token_id": 3155,
+          "token": " couple",
+          "probability": 0.012469164095818996
+        },
+        {
+          "token_id": 2513,
+          "token": " walk",
+          "probability": 0.005786839872598648
+        },
+        {
+          "token_id": 1021,
+          "token": " hand",
+          "probability": 0.0005981020512990654
+        },
+        {
+          "token_id": 287,
+          "token": " in",
+          "probability": 0.7040776014328003
+        },
+        {
+          "token_id": 1021,
+          "token": " hand",
+          "probability": 0.9598990678787231
+        },
+        {
+          "token_id": 866,
+          "token": " down",
+          "probability": 0.0852452740073204
+        },
+        {
+          "token_id": 257,
+          "token": " a",
+          "probability": 0.3209517002105713
+        },
+        {
+          "token_id": 4675,
+          "token": " street",
+          "probability": 0.3368586301803589
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.9954698085784912
+        }
+      ],
+      "compressed_data": "54a7735115b4df3f0a000000",
+      "compression_method": "arithmetic_coding",
+      "theoretical_bits": 0.014132234269262354,
+      "theoretical_bytes": 0.0017665292836577943,
+      "total_entropy": 0.014030315560941831,
+      "theoretical_ratio": 0.00017665292836577942
+    }
+  ]
+}

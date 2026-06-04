@@ -1,0 +1,68 @@
+{
+  "timestamp": "20251026_175233",
+  "model_path": "models\\fine_tuned\\gpt2-snli",
+  "test_data_file": "data\\processed\\snli_test_8_10_tokens_15_sentences.jsonl",
+  "total_sentences": 15,
+  "total_original_size_bytes": 572,
+  "total_compressed_size_bytes": 180,
+  "overall_compression_ratio": 0.3146853146853147,
+  "space_saved_percent": 68.53146853146853,
+  "individual_results": [
+    {
+      "original_text": "The church has cracks in the ceiling.",
+      "original_size_bytes": 37,
+      "compressed_size_bytes": 12,
+      "compression_ratio": 0.32432432432432434,
+      "tokens": [
+        464,
+        4928,
+        468,
+        23217,
+        287,
+        262,
+        13387,
+        13
+      ],
+      "token_probs": [
+        {
+          "token_id": 464,
+          "token": "The",
+          "probability": 0.1
+        },
+        {
+          "token_id": 4928,
+          "token": " church",
+          "probability": 0.0001473635493312031
+        },
+        {
+          "token_id": 468,
+          "token": " has",
+          "probability": 0.08637434244155884
+        },
+        {
+          "token_id": 23217,
+          "token": " cracks",
+          "probability": 3.3905819236679235e-06
+        },
+        {
+          "token_id": 287,
+          "token": " in",
+          "probability": 0.7957342863082886
+        },
+        {
+          "token_id": 262,
+          "token": " the",
+          "probability": 0.39329779148101807
+        },
+        {
+          "token_id": 13387,
+          "token": " ceiling",
+          "probability": 0.44161567091941833
+        },
+        {
+          "token_id": 13,
+          "token": ".",
+          "probability": 0.8958948850631714
+        }
+      ],
+      "compressed_data": 

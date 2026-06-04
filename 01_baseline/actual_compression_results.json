@@ -1,0 +1,22 @@
+{
+  "model_id": "gpt2",
+  "text_preview": "I have a dog named Max. He is a golden retriever and he loves to play fetch in the park. Every morning, I take him for a walk around the neighborhood. Max is very friendly and always wants to meet new",
+  "text_length": 476,
+  "num_tokens": 108,
+  "original_bytes": 476,
+  "original_bits": 3808,
+  "compressed_bytes": 172,
+  "compressed_bits": 1376,
+  "theoretical_bits": 383,
+  "compression_ratio_actual": 2.7674418604651163,
+  "compression_ratio_theoretical": 9.942558746736292,
+  "encoding_efficiency": 27.834302325581394,
+  "bits_per_token_actual": 12.74074074074074,
+  "bits_per_token_theoretical": 3.5435948371887207,
+  "gzip_size": 304,
+  "bz2_size": 323,
+  "is_correct": true,
+  "extract_time": 7.297468423843384,
+  "encode_time": 0.027000904083251953,
+  "decode_time": 0.024998903274536133
+}

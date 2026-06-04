@@ -1,0 +1,178 @@
+{
+  "model_id": "gpt2",
+  "text_preview": "I have a dog named Max. He is a golden retriever and he loves to play fetch in the park. Every morning, I take him for a walk around the neighborhood. Max is very friendly and always wants to meet new",
+  "text_length": 476,
+  "num_tokens": 108,
+  "original_bytes": 476,
+  "original_bits": 3808,
+  "theoretical_bytes": 48,
+  "theoretical_bits": 383,
+  "compression_ratio": 9.942558746736292,
+  "bits_per_token": 3.5435948371887207,
+  "entropy_per_token": 4.690539836883545,
+  "gzip_size": 304,
+  "bz2_size": 323,
+  "extract_time": 7.3087546825408936,
+  "token_stats": [
+    {
+      "index": 0,
+      "token": " have",
+      "token_id": 423,
+      "probability": 0.015221557579934597,
+      "bits_needed": 6.037740230560303,
+      "entropy": 11.117339134216309
+    },
+    {
+      "index": 1,
+      "token": " a",
+      "token_id": 257,
+      "probability": 0.08755821734666824,
+      "bits_needed": 3.513613700866699,
+      "entropy": 7.546276569366455
+    },
+    {
+      "index": 2,
+      "token": " dog",
+      "token_id": 3290,
+      "probability": 0.0013230150798335671,
+      "bits_needed": 9.561954498291016,
+      "entropy": 9.710026741027832
+    },
+    {
+      "index": 3,
+      "token": " named",
+      "token_id": 3706,
+      "probability": 0.06406603008508682,
+      "bits_needed": 3.964296579360962,
+      "entropy": 5.113828659057617
+    },
+    {
+      "index": 4,
+      "token": " Max",
+      "token_id": 5436,
+      "probability": 0.004144243896007538,
+      "bits_needed": 7.914675235748291,
+      "entropy": 10.91960334777832
+    },
+    {
+      "index": 5,
+      "token": ".",
+      "token_id": 13,
+      "probability": 0.18501171469688416,
+      "bits_needed": 2.4343113899230957,
+      "entropy": 5.303928852081299
+    },
+    {
+      "index": 6,
+      "token": " He",
+      "token_id": 679,
+      "probability": 0.4037860035896301,
+      "bits_needed": 1.3083372116088867,
+      "entropy": 4.226665019989014
+    },
+    {
+      "index": 7,
+      "token": " is",
+      "token_id": 318,
+      "probability": 0.21747197210788727,
+      "bits_needed": 2.201098680496216,
+      "entropy": 4.998174667358398
+    },
+    {
+      "index": 8,
+      "token": " a",
+      "token_id": 257,
+      "probability": 0.17386913299560547,
+      "bits_needed": 2.523926258087158,
+      "entropy": 7.23514461517334
+    },
+    {
+      "index": 9,
+      "token": " golden",
+      "token_id": 10861,
+      "probability": 0.000647778797429055,
+      "bits_needed": 10.59221076965332,
+      "entropy": 9.231659889221191
+    },
+    {
+      "index": 10,
+      "token": " retri",
+      "token_id": 37715,
+      "probability": 0.9729706048965454,
+      "bits_needed": 0.039531875401735306,
+      "entropy": 0.406404048204422
+    },
+    {
+      "index": 11,
+      "token": "ever",
+      "token_id": 964,
+      "probability": 0.9987217783927917,
+      "bits_needed": 0.0018452635267749429,
+      "entropy": 0.020715974271297455
+    },
+    {
+      "index": 12,
+      "token": " and",
+      "token_id": 290,
+      "probability": 0.15259751677513123,
+      "bits_needed": 2.7121965885162354,
+      "entropy": 4.6134724617004395
+    },
+    {
+      "index": 13,
+      "token": " he",
+      "token_id": 339,
+      "probability": 0.1426490694284439,
+      "bits_needed": 2.809457778930664,
+      "entropy": 6.347314834594727
+    },
+    {
+      "index": 14,
+      "token": " loves",
+      "token_id": 10408,
+      "probability": 0.1496219038963318,
+      "bits_needed": 2.7406067848205566,
+      "entropy": 5.466845989227295
+    },
+    {
+      "index": 15,
+      "token": " to",
+      "token_id": 284,
+      "probability": 0.2892889082431793,
+      "bits_needed": 1.789417028427124,
+      "entropy": 6.995588302612305
+    },
+    {
+      "index": 16,
+      "token": " play",
+      "token_id": 711,
+      "probability": 0.28439003229141235,
+      "bits_needed": 1.8140572309494019,
+      "entropy": 6.127146244049072
+    },
+    {
+      "index": 17,
+      "token": " fetch",
+      "token_id": 21207,
+      "probability": 0.013682370074093342,
+      "bits_needed": 6.191537857055664,
+      "entropy": 4.56782341003418
+    },
+    {
+      "index": 18,
+      "token": " in",
+      "token_id": 287,
+      "probability": 0.009590264409780502,
+      "bits_needed": 6.704213619232178,
+      "entropy": 3.1539320945739746
+    },
+    {
+      "index": 19,
+      "token": " the",
+      "token_id": 262,
+      "probability": 0.5552362203598022,
+      "bits_needed": 0.8488264083862305,
+      "entropy": 3.5371158123016357
+    }
+  ]
+}
